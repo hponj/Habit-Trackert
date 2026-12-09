@@ -1,0 +1,24 @@
+name: habit_tracker
+description: "Habit Tracker: aplikasi kebiasaan harian dengan Flutter dan Material 3."
+publish_to: 'none'
+version: 1.0.0+1
+
+# Sesuai Dart yang disertakan pada Flutter 3.44.6 di project ini.
+environment:
+  sdk: ^3.12.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  # Seluruh avatar dibundel sehingga profil tidak memerlukan akses jaringan.
+  assets:
+    - assets/images/avatars/
